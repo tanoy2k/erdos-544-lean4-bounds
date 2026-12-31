@@ -1,0 +1,16 @@
+name = "Erdos544"
+version = "1.0.0"
+keywords = ["math"]
+defaultTargets = ["Erdos544"]
+
+[leanOptions]
+pp.unicode.fun = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Erdos544"
+roots = ["Erdos544.RamseyBlockerFrontier", "Erdos544.RamseyCompletionCalculus", "Erdos544.RamseyCompletionResilience", "Erdos544.RamseyCompletionSeparation", "Erdos544.RamseyDeficitProfile", "Erdos544.RamseyDensityOne", "Erdos544.RamseyEdgeSurgery", "Erdos544.RamseyExtensionProfile", "Erdos544.RamseyFractionalBarrier", "Erdos544.RamseyMaximalCover", "Erdos544.RamseyMixedCompletion", "Erdos544.RamseyReplacement", "Erdos544.RamseySubquadratic", "Erdos544.RamseyTargetFrontier", "Erdos544.RamseyTightExchange", "Erdos544.TargetFrontier"]
